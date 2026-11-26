@@ -1,0 +1,1 @@
+"""Core Nonogram logic."""
